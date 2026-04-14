@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>TechWave</title>
+    <!-- 1. CSS Bootstrapa -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+          rel="stylesheet">
+    <!-- 2. Ikony Bootstrap (opcjonalne) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+<!-- NAV BAR-->
+<div class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">TechWave</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Strona główna</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Usługi
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Web design</a></li>
+                            <li><a class="dropdown-item" href="#">Mobile apps</a></li>
+                            <li><a class="dropdown-item" href="#">Cloud</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kontakt</a>
+                    </li>
+                </ul>
+                <ul class="nav-item">
+                    <a class="nav-link" href="#">Wycena projektu</a>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+
+
+<div class="content">
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HERO -->
+        <div class="jumbotron text-center"> <!-- NIE DODAJE GRADIENTU WŁASNEGO BO BARDZIEJ POODBA MI SIĘ BEZ ALE WIEM JAK TO ZROBIC DODAJE TTLKO BG-PRIMARY W KLASIE ALBO DODAJE SWÓJ STYLE I USTAWIAM KOLOREK :) -->
+            <hr class="my-4">
+            <h1 class="display-4">Tworzymy cyfrową przyszłość</h1>
+            <p class="lead">TechWave to nowoczesna firma technologiczna specjalizująca się w tworzeniu aplikacji webowych,
+               mobilnych i rozwiązań chmurowych.</p>
+            <p class="lead">
+                <a class="btn btn-dark btn-lg" href="#" role="button">Dowiedz się więcej</a>
+            </p>
+            <hr class="my-4">
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="container text-center">
+            <h1 class="display-4">Techwave w liczbach</h1>
+            <div class="row">
+                <div class="col">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">2137</h5>
+                            <p class="card-text">zadowolonych klientów</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">420</h5>
+                            <p class="card-text">zrealizowanych projektów</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">67</h5>
+                            <p class="card-text">lat doświadczenia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">69</h5>
+                            <p class="card-text">krajów</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4">
+        <div class="container text-center">
+            <h1 class="display-4">Nasze usługi</h1>
+            <div class="row">
+                <div class="col d-flex justify-content-center">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">Web design</h5>
+                            <p class="card-text">tworzymy nowoczesne strony internetowe</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex justify-content-center">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">Mobile apps</h5>
+                            <p class="card-text">budujemy aplikacje mobilne iOS/Android</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex justify-content-center">
+                    <div class="card text-center mb-3" style="width: 18rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">CLoud</h5>
+                            <p class="card-text">oferujemy rozwiązania chmurowe dla firm</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- CONTACT -->
+
+        <section class="container py-5">
+            <div class="row justify-content-center">
+
+                <div class="col-md-20">
+                    <div class="card shadow p-4">
+
+                        <h3 class="text-center mb-4">Kontakt</h3>
+
+                        <form>
+
+
+                            <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input class="form-control" placeholder="Imię i nazwisko">
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <input class="form-control" type="email" placeholder="Email">
+                            </div>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Wiadomość"></textarea>
+                            </div>
+                            <button class="btn btn-dark w-100">Wyślij</button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<<div class="card text-center bg-dark text-light">
+    <div class="card-body py-5">
+
+        <div class="row align-items-center">
+
+            <div class="col d-flex flex-column align-items-center">
+                <h5 class="card-title">TechWave</h5>
+                <p class="card-text text-white-50 hover:text-white bi-envelope"> lorem ipsum lorem ipsum lorem ipsum opis opis opis</p>
+            </div>
+
+            <div class="col d-flex flex-column align-items-center">
+                <h5 class="card-title">Usługi</h5>
+                <p class="card-text mb-1 text-white-50 hover:text-white">lorem ipsum</p>
+                <p class="card-text mb-1 text-white-50 hover:text-white">lorem ipsum</p>
+            </div>
+
+            <div class="col d-flex flex-column align-items-center">
+                <h5 class="card-title">Kontakt</h5>
+                <p class="card-text bi-github text-white-50 hover:text-white mb-2"> lorem ipsum </p>
+                <p class="card-text bi-linkedin text-white-50 hover:text-white mb-2"> lorem ipsum </p>
+                <p class="card-text bi-instagram text-white-50 hover:text-white mb-2"> lorem ipsum </p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+<!-- JS BOOTSTRAPA -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
